@@ -39,7 +39,7 @@ export default function Hero() {
           <img
             src={logoPath}
             alt="New B.S Bakery Logo"
-            className="h-24 md:h-32 lg:h-40 w-auto drop-shadow-2xl mix-blend-normal animate-gentle-float"
+            className="h-24 md:h-32 lg:h-40 w-24 md:w-32 lg:w-40 rounded-full drop-shadow-2xl mix-blend-normal animate-gentle-float object-cover"
             data-testid="img-logo"
           />
         </div>
