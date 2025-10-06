@@ -1,0 +1,92 @@
+import { MessageCircle } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import logoPath from "@assets/logo_1759751177648.png";
+import biscuitsPath from "@assets/biscuits_1759751459353.jpeg";
+import varkeyPath from "@assets/varkey_1759751459354.jpeg";
+
+export default function Hero() {
+  const whatsappNumber = "+919442543273";
+  const whatsappUrl = `http://wa.me/${whatsappNumber}`;
+
+  const handleWhatsAppClick = () => {
+    window.open(whatsappUrl, '_blank');
+  };
+
+  return (
+    <div className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
+      {/* Background Images with Overlay */}
+      <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 grid grid-cols-2 opacity-40">
+          <img
+            src={biscuitsPath}
+            alt="Delicious biscuits"
+            className="w-full h-full object-cover"
+          />
+          <img
+            src={varkeyPath}
+            alt="Fresh varkey"
+            className="w-full h-full object-cover"
+          />
+        </div>
+        {/* Dark overlay for text readability */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[hsl(30_40%_20%_/0.85)] via-[hsl(30_40%_20%_/0.75)] to-[hsl(30_40%_20%_/0.85)]" />
+      </div>
+
+      {/* Content */}
+      <div className="relative z-10 flex flex-col items-center justify-center px-4 py-20 text-center max-w-4xl mx-auto">
+        {/* Logo */}
+        <div className="mb-8 md:mb-12">
+          <img
+            src={logoPath}
+            alt="New B.S Bakery Logo"
+            className="h-24 md:h-32 lg:h-40 w-auto drop-shadow-2xl"
+            data-testid="img-logo"
+          />
+        </div>
+
+        {/* Title */}
+        <h1
+          className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[hsl(40_60%_98%)] mb-4 md:mb-6 drop-shadow-lg"
+          data-testid="text-title"
+        >
+          Ooty Bakery
+        </h1>
+
+        {/* Tagline */}
+        <p
+          className="text-xl md:text-2xl lg:text-3xl text-[hsl(40_60%_90%)] mb-8 md:mb-12 font-medium drop-shadow-md"
+          data-testid="text-tagline"
+        >
+          Authentic Ooty Varkey & Fresh Baked Goods
+        </p>
+
+        {/* Subtitle */}
+        <p
+          className="text-base md:text-lg text-[hsl(40_50%_85%)] mb-12 md:mb-16 max-w-2xl drop-shadow-md"
+          data-testid="text-subtitle"
+        >
+          Experience the traditional taste of Ooty with our handcrafted varkey and artisanal bakery products, 
+          made fresh daily with time-honored recipes.
+        </p>
+
+        {/* WhatsApp CTA Button */}
+        <Button
+          onClick={handleWhatsAppClick}
+          className="bg-primary hover:bg-primary text-primary-foreground px-12 py-8 text-xl md:text-2xl rounded-full shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 gap-3"
+          data-testid="button-whatsapp"
+        >
+          <MessageCircle className="w-7 h-7 md:w-8 md:h-8" />
+          WhatsApp Me
+        </Button>
+
+        {/* Trust Element */}
+        <p
+          className="mt-12 md:mt-16 text-sm md:text-base text-[hsl(40_50%_80%)] font-light drop-shadow-sm"
+          data-testid="text-trust"
+        >
+          Family Recipe • Authentic Ooty Tradition
+        </p>
+      </div>
+    </div>
+  );
+}
