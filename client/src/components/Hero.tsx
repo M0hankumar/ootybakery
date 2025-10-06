@@ -14,22 +14,32 @@ export default function Hero() {
 
   return (
     <div className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
-      {/* Background Images with Overlay */}
+      {/* Background Images with HDR-Enhanced Overlay */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 grid grid-cols-2 opacity-60">
+        <div className="absolute inset-0 grid grid-cols-2 opacity-70">
           <img
             src={biscuitsPath}
             alt="Delicious biscuits"
             className="w-full h-full object-cover"
+            style={{
+              filter: 'contrast(1.2) saturate(1.3) brightness(0.9)',
+            }}
           />
           <img
             src={varkeyPath}
             alt="Fresh varkey"
             className="w-full h-full object-cover"
+            style={{
+              filter: 'contrast(1.2) saturate(1.3) brightness(0.9)',
+            }}
           />
         </div>
-        {/* Lighter overlay for better product visibility */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[hsl(30_40%_20%_/0.5)] via-[hsl(30_40%_20%_/0.4)] to-[hsl(30_40%_20%_/0.5)]" />
+        {/* Multi-layer gradient for depth and HDR effect */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[hsl(30_45%_15%_/0.6)] via-[hsl(30_40%_18%_/0.4)] to-[hsl(30_45%_15%_/0.65)]" />
+        <div className="absolute inset-0 bg-gradient-radial from-transparent via-[hsl(30_35%_20%_/0.2)] to-[hsl(30_50%_10%_/0.4)]" 
+             style={{
+               background: 'radial-gradient(ellipse at center, transparent 0%, rgba(40, 30, 20, 0.2) 50%, rgba(30, 20, 10, 0.4) 100%)'
+             }} />
       </div>
 
       {/* Content */}
@@ -46,11 +56,14 @@ export default function Hero() {
 
         {/* Title */}
         <h1
-          className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[hsl(45_100%_95%)] mb-4 md:mb-6 drop-shadow-lg animate-fade-in"
-          style={{ textShadow: '0 4px 12px rgba(0,0,0,0.4), 0 0 40px rgba(255,200,100,0.3)' }}
+          className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-[hsl(45_100%_96%)] mb-4 md:mb-6 drop-shadow-lg animate-fade-in tracking-wide"
+          style={{ 
+            textShadow: '0 4px 16px rgba(0,0,0,0.5), 0 0 50px rgba(255,200,100,0.25), 0 2px 4px rgba(0,0,0,0.8)',
+            letterSpacing: '0.02em'
+          }}
           data-testid="text-title"
         >
-          Ooty Bakery
+          The Ooty Varkey Factory
         </h1>
 
         {/* Tagline */}
