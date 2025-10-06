@@ -16,7 +16,7 @@ export default function Hero() {
     <div className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
       {/* Background Images with Overlay */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 grid grid-cols-2 opacity-40">
+        <div className="absolute inset-0 grid grid-cols-2 opacity-60">
           <img
             src={biscuitsPath}
             alt="Delicious biscuits"
@@ -28,25 +28,25 @@ export default function Hero() {
             className="w-full h-full object-cover"
           />
         </div>
-        {/* Dark overlay for text readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[hsl(30_40%_20%_/0.85)] via-[hsl(30_40%_20%_/0.75)] to-[hsl(30_40%_20%_/0.85)]" />
+        {/* Lighter overlay for better product visibility */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[hsl(30_40%_20%_/0.5)] via-[hsl(30_40%_20%_/0.4)] to-[hsl(30_40%_20%_/0.5)]" />
       </div>
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center px-4 py-20 text-center max-w-4xl mx-auto">
-        {/* Logo */}
-        <div className="mb-8 md:mb-12">
+        {/* Logo with Animation */}
+        <div className="mb-8 md:mb-12 animate-fade-in-down">
           <img
             src={logoPath}
             alt="New B.S Bakery Logo"
-            className="h-24 md:h-32 lg:h-40 w-auto drop-shadow-2xl"
+            className="h-24 md:h-32 lg:h-40 w-auto drop-shadow-2xl mix-blend-normal animate-gentle-float"
             data-testid="img-logo"
           />
         </div>
 
         {/* Title */}
         <h1
-          className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[hsl(40_60%_98%)] mb-4 md:mb-6 drop-shadow-lg"
+          className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[hsl(40_60%_98%)] mb-4 md:mb-6 drop-shadow-lg animate-fade-in"
           data-testid="text-title"
         >
           Ooty Bakery
@@ -54,7 +54,7 @@ export default function Hero() {
 
         {/* Tagline */}
         <p
-          className="text-xl md:text-2xl lg:text-3xl text-[hsl(40_60%_90%)] mb-8 md:mb-12 font-medium drop-shadow-md"
+          className="text-xl md:text-2xl lg:text-3xl text-[hsl(40_60%_90%)] mb-8 md:mb-12 font-medium drop-shadow-md animate-fade-in"
           data-testid="text-tagline"
         >
           Authentic Ooty Varkey & Fresh Baked Goods
@@ -62,17 +62,17 @@ export default function Hero() {
 
         {/* Subtitle */}
         <p
-          className="text-base md:text-lg text-[hsl(40_50%_85%)] mb-12 md:mb-16 max-w-2xl drop-shadow-md"
+          className="text-base md:text-lg text-[hsl(40_50%_85%)] mb-12 md:mb-16 max-w-2xl drop-shadow-md animate-fade-in"
           data-testid="text-subtitle"
         >
           Experience the traditional taste of Ooty with our handcrafted varkey and artisanal bakery products, 
           made fresh daily with time-honored recipes.
         </p>
 
-        {/* WhatsApp CTA Button */}
+        {/* WhatsApp CTA Button - WhatsApp Green */}
         <Button
           onClick={handleWhatsAppClick}
-          className="bg-primary hover:bg-primary text-primary-foreground px-12 py-8 text-xl md:text-2xl rounded-full shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 gap-3"
+          className="bg-[#25D366] hover:bg-[#20BA5A] text-white px-12 py-8 text-xl md:text-2xl rounded-full shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 gap-3 animate-fade-in-up border-0"
           data-testid="button-whatsapp"
         >
           <MessageCircle className="w-7 h-7 md:w-8 md:h-8" />
@@ -81,7 +81,7 @@ export default function Hero() {
 
         {/* Trust Element */}
         <p
-          className="mt-12 md:mt-16 text-sm md:text-base text-[hsl(40_50%_80%)] font-light drop-shadow-sm"
+          className="mt-12 md:mt-16 text-sm md:text-base text-[hsl(40_50%_80%)] font-light drop-shadow-sm animate-fade-in"
           data-testid="text-trust"
         >
           Family Recipe • Authentic Ooty Tradition
