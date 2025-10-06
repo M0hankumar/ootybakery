@@ -46,7 +46,8 @@ export default function Hero() {
 
         {/* Title */}
         <h1
-          className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[hsl(40_60%_98%)] mb-4 md:mb-6 drop-shadow-lg animate-fade-in"
+          className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-[hsl(45_100%_95%)] mb-4 md:mb-6 drop-shadow-lg animate-fade-in"
+          style={{ textShadow: '0 4px 12px rgba(0,0,0,0.4), 0 0 40px rgba(255,200,100,0.3)' }}
           data-testid="text-title"
         >
           Ooty Bakery
@@ -54,7 +55,8 @@ export default function Hero() {
 
         {/* Tagline */}
         <p
-          className="text-xl md:text-2xl lg:text-3xl text-[hsl(40_60%_90%)] mb-8 md:mb-12 font-medium drop-shadow-md animate-fade-in"
+          className="text-xl md:text-2xl lg:text-3xl text-[hsl(35_95%_85%)] mb-8 md:mb-12 font-semibold drop-shadow-md animate-fade-in"
+          style={{ textShadow: '0 2px 8px rgba(0,0,0,0.4)' }}
           data-testid="text-tagline"
         >
           Authentic Ooty Varkey & Fresh Baked Goods
@@ -62,7 +64,8 @@ export default function Hero() {
 
         {/* Subtitle */}
         <p
-          className="text-base md:text-lg text-[hsl(40_50%_85%)] mb-12 md:mb-16 max-w-2xl drop-shadow-md animate-fade-in"
+          className="text-base md:text-lg text-[hsl(40_80%_92%)] mb-12 md:mb-16 max-w-2xl drop-shadow-md animate-fade-in font-medium"
+          style={{ textShadow: '0 2px 6px rgba(0,0,0,0.3)' }}
           data-testid="text-subtitle"
         >
           Experience the traditional taste of Ooty with our handcrafted varkey and artisanal bakery products, 
@@ -81,7 +84,8 @@ export default function Hero() {
 
         {/* Trust Element */}
         <p
-          className="mt-12 md:mt-16 text-sm md:text-base text-[hsl(40_50%_80%)] font-light drop-shadow-sm animate-fade-in"
+          className="mt-12 md:mt-16 text-sm md:text-base text-[hsl(35_70%_88%)] font-medium drop-shadow-sm animate-fade-in"
+          style={{ textShadow: '0 1px 4px rgba(0,0,0,0.3)' }}
           data-testid="text-trust"
         >
           Family Recipe • Authentic Ooty Tradition
