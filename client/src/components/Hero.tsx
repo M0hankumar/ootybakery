@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoPath from "@assets/Gemini_Generated_Image_t2rzmkt2rzmkt2rz_1759757639290.png";
+import logoPath from "@assets/logo_1759751177648.png";
 import biscuitsPath from "@assets/biscuits_1759751459353.jpeg";
 import varkeyPath from "@assets/varkey_1759751459354.jpeg";
 
